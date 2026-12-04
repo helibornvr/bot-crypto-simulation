@@ -1,13 +1,13 @@
 {
   "cycle": 1,
   "debut": "2026-11-24T15:44:13+00:00",
-  "liquidites": 40.0,
+  "liquidites": 25.0,
   "encaisse": 43.57778314217911,
   "pause_danger": false,
   "achats_bloques": false,
   "arret_total": false,
   "cycle_bouclable_signale": false,
-  "dernier_bilan": "2026-12-03",
+  "dernier_bilan": "2026-12-04",
   "positions": {
     "BTC": {
       "statut": "clos",
@@ -17,7 +17,7 @@
       "investi": 50.0,
       "recu": 43.57778314217911,
       "stop": 47860.0,
-      "dernier_prix": 46621.02
+      "dernier_prix": 45196.03
     },
     "ETH": {
       "statut": "t12",
@@ -27,7 +27,7 @@
       "investi": 100.0,
       "recu": 0.0,
       "stop": 1313.0,
-      "dernier_prix": 1431.375
+      "dernier_prix": 1421.725
     },
     "SOL": {
       "statut": "t1",
@@ -37,17 +37,17 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 50.09,
-      "dernier_prix": 61.81
+      "dernier_prix": 57.6
     },
     "XRP": {
-      "statut": "t1",
+      "statut": "t12",
       "t1": true,
-      "t2": false,
-      "quantite": 6.595448211797491,
-      "investi": 5.0,
+      "t2": true,
+      "quantite": 13.50878803652972,
+      "investi": 10.0,
       "recu": 0.0,
       "stop": 0.6602,
-      "dernier_prix": 0.75355
+      "dernier_prix": 0.7189
     },
     "LINK": {
       "statut": "t1",
@@ -57,7 +57,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 6.364,
-      "dernier_prix": 7.793615
+      "dernier_prix": 7.55838
     },
     "ADA": {
       "statut": "t1",
@@ -67,7 +67,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 0.1038,
-      "dernier_prix": 0.127165
+      "dernier_prix": 0.124155
     },
     "DOGE": {
       "statut": "attente",
@@ -77,7 +77,7 @@
       "investi": 0.0,
       "recu": 0.0,
       "stop": 0.03953,
-      "dernier_prix": 0.05074
+      "dernier_prix": 0.049815
     },
     "AVAX": {
       "statut": "t1",
@@ -87,27 +87,27 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 4.764,
-      "dernier_prix": 5.5745
+      "dernier_prix": 5.465
     },
     "SUI": {
-      "statut": "attente",
-      "t1": false,
+      "statut": "t1",
+      "t1": true,
       "t2": false,
-      "quantite": 0.0,
-      "investi": 0.0,
+      "quantite": 8.859700773709063,
+      "investi": 5.0,
       "recu": 0.0,
       "stop": 0.4597,
-      "dernier_prix": 0.5829672965500298
+      "dernier_prix": 0.5609670266459053
     },
     "LTC": {
-      "statut": "attente",
-      "t1": false,
+      "statut": "t1",
+      "t1": true,
       "t2": false,
-      "quantite": 0.0,
-      "investi": 0.0,
+      "quantite": 0.14177316293929712,
+      "investi": 5.0,
       "recu": 0.0,
       "stop": 29.05,
-      "dernier_prix": 36.2465
+      "dernier_prix": 35.056
     },
     "ZEC": {
       "statut": "attente",
@@ -117,7 +117,7 @@
       "investi": 0.0,
       "recu": 0.0,
       "stop": 470.7,
-      "dernier_prix": 843.837
+      "dernier_prix": 862.178
     },
     "XLM": {
       "statut": "t1",
@@ -127,7 +127,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 0.08845,
-      "dernier_prix": 0.103344
+      "dernier_prix": 0.101811
     }
   },
   "notif_ok": true

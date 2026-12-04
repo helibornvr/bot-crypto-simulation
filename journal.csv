@@ -9,3 +9,6 @@ date_paris;crypto;action;prix_eur;montant_eur;quantite;raison
 2026-12-04 11:08;LINK;achat t1;7.79361;5.00;0.6377015;prix sous le seuil d'achat
 2026-12-04 11:08;ADA;achat t1;0.127165;5.00;39.083081;prix sous le seuil d'achat
 2026-12-04 11:08;XLM;achat t1;0.103344;5.00;48.09181;prix sous le seuil d'achat
+2026-12-04 20:00;XRP;achat t2;0.7189;5.00;6.9133398;prix sous le seuil d'achat
+2026-12-04 20:00;SUI;achat t1;0.560967;5.00;8.8597008;prix sous le seuil d'achat
+2026-12-04 20:00;LTC;achat t1;35.056;5.00;0.14177316;prix sous le seuil d'achat
