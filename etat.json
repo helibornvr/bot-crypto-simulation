@@ -17,7 +17,7 @@
       "investi": 50.0,
       "recu": 43.57778314217911,
       "stop": 47860.0,
-      "dernier_prix": 42818.875
+      "dernier_prix": 43686.705
     },
     "ETH": {
       "statut": "clos",
@@ -27,7 +27,7 @@
       "investi": 100.0,
       "recu": 84.53442894747458,
       "stop": 1313.0,
-      "dernier_prix": 1301.045
+      "dernier_prix": 1313.84
     },
     "SOL": {
       "statut": "t1",
@@ -37,7 +37,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 50.09,
-      "dernier_prix": 54.18
+      "dernier_prix": 55.0
     },
     "XRP": {
       "statut": "clos",
@@ -47,7 +47,7 @@
       "investi": 10.0,
       "recu": 8.803894654893806,
       "stop": 0.6602,
-      "dernier_prix": 0.72295
+      "dernier_prix": 0.7259
     },
     "LINK": {
       "statut": "t1",
@@ -57,7 +57,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 6.364,
-      "dernier_prix": 6.76329
+      "dernier_prix": 6.65825
     },
     "ADA": {
       "statut": "t1",
@@ -67,7 +67,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 0.1038,
-      "dernier_prix": 0.118295
+      "dernier_prix": 0.11736
     },
     "DOGE": {
       "statut": "attente",
@@ -77,7 +77,7 @@
       "investi": 0.0,
       "recu": 0.0,
       "stop": 0.03953,
-      "dernier_prix": 0.044385
+      "dernier_prix": 0.04458
     },
     "AVAX": {
       "statut": "t1",
@@ -87,7 +87,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 4.764,
-      "dernier_prix": 5.214
+      "dernier_prix": 5.2165
     },
     "SUI": {
       "statut": "t1",
@@ -97,7 +97,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 0.4597,
-      "dernier_prix": 0.5384141729132956
+      "dernier_prix": 0.5406047940014291
     },
     "LTC": {
       "statut": "t1",
@@ -107,7 +107,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 29.05,
-      "dernier_prix": 32.3745
+      "dernier_prix": 31.9005
     },
     "ZEC": {
       "statut": "attente",
@@ -117,7 +117,7 @@
       "investi": 0.0,
       "recu": 0.0,
       "stop": 470.7,
-      "dernier_prix": 675.665
+      "dernier_prix": 699.496
     },
     "XLM": {
       "statut": "t1",
@@ -127,7 +127,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 0.08845,
-      "dernier_prix": 0.113221
+      "dernier_prix": 0.1117905
     }
   },
   "notif_ok": true
