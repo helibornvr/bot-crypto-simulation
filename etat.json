@@ -17,7 +17,7 @@
       "investi": 50.0,
       "recu": 43.57778314217911,
       "stop": 47860.0,
-      "dernier_prix": 46172.12
+      "dernier_prix": 46388.98
     },
     "ETH": {
       "statut": "clos",
@@ -27,7 +27,7 @@
       "investi": 100.0,
       "recu": 84.53442894747458,
       "stop": 1313.0,
-      "dernier_prix": 1473.85
+      "dernier_prix": 1479.58
     },
     "SOL": {
       "statut": "t1",
@@ -37,7 +37,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 50.09,
-      "dernier_prix": 56.24
+      "dernier_prix": 56.41
     },
     "XRP": {
       "statut": "clos",
@@ -47,7 +47,7 @@
       "investi": 10.0,
       "recu": 8.803894654893806,
       "stop": 0.6602,
-      "dernier_prix": 0.7543
+      "dernier_prix": 0.7554
     },
     "LINK": {
       "statut": "clos",
@@ -57,7 +57,7 @@
       "investi": 5.0,
       "recu": 4.010237402951004,
       "stop": 6.364,
-      "dernier_prix": 7.31765
+      "dernier_prix": 7.32259
     },
     "ADA": {
       "statut": "t1",
@@ -67,7 +67,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 0.1038,
-      "dernier_prix": 0.11879
+      "dernier_prix": 0.11961
     },
     "DOGE": {
       "statut": "attente",
@@ -87,7 +87,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 4.764,
-      "dernier_prix": 5.353
+      "dernier_prix": 5.389
     },
     "SUI": {
       "statut": "t1",
@@ -97,7 +97,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 0.4597,
-      "dernier_prix": 0.5331678792
+      "dernier_prix": 0.535784232607673
     },
     "LTC": {
       "statut": "t1",
@@ -107,7 +107,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 29.05,
-      "dernier_prix": 39.286
+      "dernier_prix": 39.402
     },
     "ZEC": {
       "statut": "attente",
@@ -117,7 +117,7 @@
       "investi": 0.0,
       "recu": 0.0,
       "stop": 470.7,
-      "dernier_prix": 759.1615407200001
+      "dernier_prix": 755.8351338617837
     },
     "XLM": {
       "statut": "t1",
@@ -127,7 +127,7 @@
       "investi": 5.0,
       "recu": 0.0,
       "stop": 0.08845,
-      "dernier_prix": 0.108098
+      "dernier_prix": 0.108445
     }
   },
   "notif_ok": true
